@@ -1,0 +1,9 @@
+{
+  "name": "Clínica Personart",
+  "description": "Plataforma de gestão e agendamento para Clínica de Psicologia Personart",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
